@@ -1694,6 +1694,7 @@ extension L10n {
         "insights.noAmount": "no amount",
         "insights.overdue": "overdue",
         "insights.looksPaid": "transfer found, confirm on web",
+        "insights.duplicate": "same tax as in the calendar, not counted",
         "insights.expected": "expected",
         "insights.uncertain": "uncertain",
         "insights.source.OBLIGATION": "tax calendar",

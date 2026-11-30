@@ -1742,6 +1742,7 @@ enum L10n {
         "insights.noAmount": "bez kwoty",
         "insights.overdue": "po terminie",
         "insights.looksPaid": "jest przelew, potwierdź na webie",
+        "insights.duplicate": "ten sam podatek co w terminarzu, poza sumą",
         "insights.expected": "przewidywane",
         "insights.uncertain": "niepewne",
         "insights.source.OBLIGATION": "terminarz",
