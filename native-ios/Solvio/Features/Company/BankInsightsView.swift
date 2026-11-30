@@ -195,6 +195,7 @@ struct BankInsightsView: View {
             switch item.status {
             case "OVERDUE": return locale.t("insights.overdue")
             case "LOOKS_PAID": return locale.t("insights.looksPaid")
+            case "DUPLICATE": return locale.t("insights.duplicate")
             default:
                 if item.source == "SERIES" { return locale.t(item.certainty == "EXPECTED" ? "insights.expected" : "insights.uncertain") }
                 return locale.t("insights.source." + item.source)
@@ -207,9 +208,9 @@ struct BankInsightsView: View {
             title: item.title,
             subtitle: item.detail,
             value: value,
-            valueColor: item.status == "LOOKS_PAID" ? Theme.mutedForeground : (item.direction == "IN" ? Theme.success : Theme.foreground),
+            valueColor: item.status == "LOOKS_PAID" || item.status == "DUPLICATE" ? Theme.mutedForeground : (item.direction == "IN" ? Theme.success : Theme.foreground),
             note: note,
-            noteColor: item.status == "OVERDUE" ? Theme.destructive : (item.status == "LOOKS_PAID" ? Theme.warning : Theme.mutedForeground)
+            noteColor: item.status == "OVERDUE" ? Theme.destructive : (item.status == "LOOKS_PAID" || item.status == "DUPLICATE" ? Theme.warning : Theme.mutedForeground)
         )
     }
 
