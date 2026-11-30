@@ -8,21 +8,23 @@ export const metadata: Metadata = {
 // Legal page rendered inside the (marketing) layout (Header + Footer).
 // Linked from the iOS app (Settings → O aplikacji → Polityka prywatności)
 // and required for App Store submission. Content reflects the app's real
-// data flows; Wojtek should have the legal specifics reviewed before launch.
+// data flows (verified 2026-11-30: Coolify on netcup, OpenAI, Enable Banking);
+// Wojtek should have the legal specifics reviewed before launch.
 export default function PrivacyPage() {
   return (
     <article className="mx-auto max-w-3xl px-5 py-16 sm:py-20">
       <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
         Polityka prywatności
       </h1>
-      <p className="mt-3 text-sm text-muted-foreground">Ostatnia aktualizacja: 29 maja 2026</p>
+      <p className="mt-3 text-sm text-muted-foreground">Ostatnia aktualizacja: 30 listopada 2026</p>
 
       <div className="mt-10 space-y-10 text-[15px] leading-relaxed text-foreground/90">
         <section className="space-y-3">
           <h2 className="text-xl font-semibold text-foreground">1. Administrator danych</h2>
           <p>
-            Administratorem Twoich danych osobowych jest <strong>Programo s.j.</strong> — twórca
-            aplikacji Solvio. W sprawach dotyczących prywatności możesz skontaktować się z nami pod
+            Administratorem Twoich danych osobowych jest <strong>Programo s.j.</strong> (NIP
+            7792604466, KRS 0001233841), twórca i operator aplikacji Solvio oraz systemu finansowego
+            Programo, z którym Solvio się łączy. W sprawach dotyczących prywatności możesz skontaktować się z nami pod
             adresem{' '}
             <a href="mailto:support@solvio.app" className="font-medium underline underline-offset-4">
               support@solvio.app
@@ -47,9 +49,14 @@ export default function PrivacyPage() {
               <strong>Dane firmowe</strong> (tryb biznesowy, opcjonalnie) — faktury, dane do VAT/JPK.
             </li>
             <li>
-              <strong>Dane bankowe</strong> (opcjonalnie) — jeśli świadomie połączysz konto bankowe,
-              pobieramy historię transakcji za pośrednictwem licencjonowanego dostawcy AIS
-              (GoCardless / Nordigen). Możesz odłączyć bank w każdej chwili.
+              <strong>Dane bankowe</strong> (opcjonalnie) — jeśli świadomie połączysz rachunek,
+              pobieramy go za pośrednictwem Enable Banking Oy (Finlandia), dostawcy usługi dostępu do
+              informacji o rachunku (AIS) w rozumieniu PSD2. Pobieramy: numer i nazwę rachunku, imię
+              i nazwisko lub nazwę posiadacza, saldo oraz transakcje (data, kwota, waluta, nazwa
+              i rachunek kontrahenta, tytuł). Dostęp jest wyłącznie do odczytu: nie inicjujemy
+              płatności. Zgodę wyrażasz w serwisie swojego banku, na czas przez niego określony
+              (zwykle do 180 dni). Możesz ją odwołać w Solvio („Konta i zgody” → „Odłącz”) albo
+              w banku.
             </li>
             <li>
               <strong>Dane techniczne</strong> — minimalne informacje niezbędne do działania i
@@ -73,9 +80,10 @@ export default function PrivacyPage() {
           <h2 className="text-xl font-semibold text-foreground">4. Przetwarzanie przez AI i OCR</h2>
           <p>
             Aby odczytać paragony oraz generować analizy i sugestie oszczędności, korzystamy z
-            usług przetwarzania AI i OCR (Microsoft Azure OpenAI / OpenAI oraz Azure Document
-            Intelligence). Treść paragonu lub zapytania jest przesyłana do tych dostawców wyłącznie w
-            celu wykonania danej operacji. Nie wykorzystujemy Twoich danych do trenowania modeli i
+            usług OpenAI. Zdjęcie paragonu lub treść zapytania jest przesyłana do OpenAI wyłącznie w
+            celu wykonania danej operacji. OpenAI przetwarza dane także poza Europejskim Obszarem
+            Gospodarczym (USA) na podstawie standardowych klauzul umownych. Danych bankowych nie
+            przesyłamy do modeli AI. Nie wykorzystujemy Twoich danych do trenowania modeli i
             nie sprzedajemy ich.
           </p>
         </section>
@@ -83,9 +91,8 @@ export default function PrivacyPage() {
         <section className="space-y-3">
           <h2 className="text-xl font-semibold text-foreground">5. Gdzie przechowujemy dane</h2>
           <p>
-            Dane przechowujemy w bazie danych zlokalizowanej w Unii Europejskiej (Neon, region
-            Frankfurt). Zdjęcia paragonów i wygenerowane raporty przechowujemy w usłudze Vercel Blob.
-            Transmisja danych jest szyfrowana (HTTPS/TLS), a wrażliwe tokeny są szyfrowane „w
+            Dane Solvio, zdjęcia paragonów oraz dane bankowe przechowujemy na serwerze Programo
+            w centrum danych netcup GmbH w Norymberdze (Niemcy). Transmisja danych jest szyfrowana (HTTPS/TLS), a wrażliwe tokeny są szyfrowane „w
             spoczynku”.
           </p>
         </section>
@@ -94,9 +101,9 @@ export default function PrivacyPage() {
           <h2 className="text-xl font-semibold text-foreground">6. Podmioty przetwarzające</h2>
           <p>
             Powierzamy dane zaufanym dostawcom działającym w naszym imieniu wyłącznie w zakresie
-            niezbędnym do działania usługi: hosting i baza danych (Vercel, Neon), przetwarzanie AI/OCR
-            (Microsoft Azure, OpenAI) oraz — jeśli włączysz integrację — dostawca danych bankowych
-            (GoCardless / Nordigen). Nie udostępniamy danych w celach marketingowych ani ich nie
+            niezbędnym do działania usługi: hosting i baza danych (netcup GmbH, Niemcy), przetwarzanie
+            AI i odczyt paragonów (OpenAI) oraz, jeśli połączysz bank, dostawca danych bankowych
+            (Enable Banking Oy, Finlandia). Nie udostępniamy danych w celach marketingowych ani ich nie
             sprzedajemy.
           </p>
         </section>
@@ -128,7 +135,9 @@ export default function PrivacyPage() {
           <p>
             Dane przechowujemy tak długo, jak długo istnieje Twoje konto. Po usunięciu konta dane są
             trwale usuwane; w logach bezpieczeństwa może pozostać jedynie pseudonimowy zapis faktu
-            usunięcia konta.
+            usunięcia konta. Po odłączeniu banku nie pobieramy nowych danych. Pobrane wcześniej
+            transakcje rachunku prywatnego usuwamy na Twoje żądanie, a transakcje rachunku firmowego
+            przechowujemy tak długo, jak wymagają tego przepisy o rachunkowości i podatkach.
           </p>
         </section>
 

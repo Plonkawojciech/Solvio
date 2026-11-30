@@ -6,6 +6,23 @@
 
 ---
 
+## 2026-11-30 — Najbliższe 30 dni i stałe płatności, dokumenty pod Enable Banking
+
+- `GET /api/crm/bank/insights?scope=FIRMA|PRYWATNE` (sesja): most do
+  `/api/v1/bank/insights` z CRM-a. CRM liczy serie, prognozę i sumy na podmiot,
+  apka pokazuje to samo co web (Bank → Terminy). 403 i 404 dają 404
+  „niedostępne”, nigdy pustą prognozę.
+- iPhone: „Najbliższe 30 dni” na Firmie (skrót) i „Moje najbliższe 30 dni” na
+  Panelu. Karta pojawia się tylko wtedy, gdy CRM odda prywatną prognozę.
+  Potwierdzanie serii i zapłat zostaje na webie.
+- Polityka prywatności i regulamin: operator Programo s.j. (NIP, KRS), dostawca
+  danych bankowych Enable Banking Oy, hosting netcup (Norymberga), AI OpenAI.
+  Usunięte nieaktualne GoCardless/Nordigen, Vercel, Neon i Azure oraz „s.c.”.
+  Adresy do formularza Enable Banking: `https://solvio-app.programo.pl/privacy`
+  i `/terms`.
+
+---
+
 ## 2026-11-24 — Firma: „Wymaga uwagi", szybkie działania, web w apce
 
 - **Backend:** `GET /api/crm/accounting/todo` (sesja), ten sam wzorzec co reszta

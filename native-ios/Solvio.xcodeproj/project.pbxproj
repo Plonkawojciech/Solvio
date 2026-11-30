@@ -38,6 +38,7 @@
 		484C61E2785D5185B2DD0BE3 /* AccountingRepo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20B13D06260AD40F58B63629 /* AccountingRepo.swift */; };
 		4B12943760C51264B3BB84D8 /* AccountingStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CFDBF024B26A7FCCA6A16C5 /* AccountingStoreTests.swift */; };
 		4B4636DA5BE9860C3E7D62AD /* ExpenseEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03B76FC8CFA09A49AA89F5F5 /* ExpenseEditorSheet.swift */; };
+		4C299A909CE9FD7C3EB3ACEA /* BankInsightsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C07A46728F2B72149CFFA0E /* BankInsightsTests.swift */; };
 		4EAC3793CB09BB192C88A4E7 /* CrmStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A46FEDE41DE354180E43AF7 /* CrmStore.swift */; };
 		555E395256DCA86F2C6AC4E3 /* AccountingModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7452E495A79E2C2AAEFC345 /* AccountingModels.swift */; };
 		58F83302451948336CE59AEA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 654282E8C172B560969E4549 /* PrivacyInfo.xcprivacy */; };
@@ -54,6 +55,7 @@
 		7A2C515B2E4669D2C802BD8B /* ToastCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EAC82DB72FC502D7F96FAAE /* ToastCenter.swift */; };
 		7B3ED58AFDC6928AB8F72E72 /* CrmModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBA4FAA0DB438737C72D8317 /* CrmModels.swift */; };
 		83C7218FA1E5C1B91C36451F /* CameraPicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24BD0456BC165D29B0F48B38 /* CameraPicker.swift */; };
+		8B4C388B3F134E9D7F6EBF73 /* BankInsightsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 345D93BDD86369CEBD1DFB9C /* BankInsightsView.swift */; };
 		8F249B7DA4009BDD381A56EE /* ReceiptReviewSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0091C5D72BBD694D62E59ED3 /* ReceiptReviewSheet.swift */; };
 		930CEE120531336867388533 /* CompanyComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D842AED24BD03304A759061 /* CompanyComponents.swift */; };
 		94E089687405B6C4F12E96BF /* EntityChoiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4266CB477F7419144A794211 /* EntityChoiceTests.swift */; };
@@ -123,6 +125,7 @@
 		2CD60021FCA4483FE9466005 /* CrmCommitmentsList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrmCommitmentsList.swift; sourceTree = "<group>"; };
 		2EC1C0E07371022FBCD08A3F /* FmtTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FmtTests.swift; sourceTree = "<group>"; };
 		3307232C0092760A40D85C77 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		345D93BDD86369CEBD1DFB9C /* BankInsightsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BankInsightsView.swift; sourceTree = "<group>"; };
 		3494EB16FE8E3D7075771177 /* ExpensesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpensesListView.swift; sourceTree = "<group>"; };
 		3B1B9231B29DEA5E88D4FF5A /* AccountingStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountingStore.swift; sourceTree = "<group>"; };
 		3CFDBF024B26A7FCCA6A16C5 /* AccountingStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountingStoreTests.swift; sourceTree = "<group>"; };
@@ -150,6 +153,7 @@
 		7067708AD65AA9D19404060F /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
 		720DDDBC05720D48B1163A12 /* CrmEntryEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrmEntryEditorSheet.swift; sourceTree = "<group>"; };
 		7AFD9B53A8560716EBC70437 /* SessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionStore.swift; sourceTree = "<group>"; };
+		7C07A46728F2B72149CFFA0E /* BankInsightsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BankInsightsTests.swift; sourceTree = "<group>"; };
 		7F03374F42510D4B3B531D6C /* CrmSectionScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrmSectionScreen.swift; sourceTree = "<group>"; };
 		82A7C9360DCFB8E30780DF94 /* PagedList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PagedList.swift; sourceTree = "<group>"; };
 		87CD3E7643B3FEDAFB89E949 /* CrmSummaryCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrmSummaryCard.swift; sourceTree = "<group>"; };
@@ -378,6 +382,7 @@
 		EC0EC8131845B1516F567DDF /* Company */ = {
 			isa = PBXGroup;
 			children = (
+				345D93BDD86369CEBD1DFB9C /* BankInsightsView.swift */,
 				6D842AED24BD03304A759061 /* CompanyComponents.swift */,
 				BF740E9588115A778DDBFBC2 /* CompanyView.swift */,
 				E671FC545380F28AA93954A9 /* DocumentsView.swift */,
@@ -396,6 +401,7 @@
 				06CD4E5E4FDEF0C3DCD217B9 /* AccountingModelsTests.swift */,
 				3CFDBF024B26A7FCCA6A16C5 /* AccountingStoreTests.swift */,
 				A9CA1344A468B5F4E85C770E /* ApiErrorTests.swift */,
+				7C07A46728F2B72149CFFA0E /* BankInsightsTests.swift */,
 				8A670B8F8F085320EB70C49D /* CrmStoreTests.swift */,
 				4266CB477F7419144A794211 /* EntityChoiceTests.swift */,
 				2EC1C0E07371022FBCD08A3F /* FmtTests.swift */,
@@ -543,6 +549,7 @@
 				233274E70355C77E36B98A6D /* AppLocale.swift in Sources */,
 				A2320653A66EC7B4A006289F /* AppRouter.swift in Sources */,
 				3178FC9F710A29C499D4DB9D /* AppTheme.swift in Sources */,
+				8B4C388B3F134E9D7F6EBF73 /* BankInsightsView.swift in Sources */,
 				83C7218FA1E5C1B91C36451F /* CameraPicker.swift in Sources */,
 				930CEE120531336867388533 /* CompanyComponents.swift in Sources */,
 				11BB3BA7CC539696E59471E3 /* CompanyView.swift in Sources */,
@@ -608,6 +615,7 @@
 				5E8D31F6D6B5FBB19BA0A8B3 /* AccountingModelsTests.swift in Sources */,
 				4B12943760C51264B3BB84D8 /* AccountingStoreTests.swift in Sources */,
 				1F2B56393D967AEA2697DAD5 /* ApiErrorTests.swift in Sources */,
+				4C299A909CE9FD7C3EB3ACEA /* BankInsightsTests.swift in Sources */,
 				79B489FC857A862489B5775A /* CrmStoreTests.swift in Sources */,
 				94E089687405B6C4F12E96BF /* EntityChoiceTests.swift in Sources */,
 				BB97BCB60279142B0E34B137 /* FXRatesTests.swift in Sources */,

@@ -52,6 +52,7 @@ struct DashboardView: View {
                     if !m.topCategories.isEmpty { categoriesCard(m) }
                     recentCard(m)
                 }
+                if separatesMoney { PrivateInsightsLink() }
 
                 // Firma stoi pod moimi pieniędzmi, a nie w ich sumie: to dwa
                 // różne budżety, nie jeden wspólny.

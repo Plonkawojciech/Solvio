@@ -114,6 +114,9 @@ struct CompanyView: View {
         if crm.hasBank {
             items.append(Shortcut(labelKey: "crm.bank", icon: "building.columns", route: .crm(.bank)))
         }
+        if showsAccounting || crm.hasBank {
+            items.append(Shortcut(labelKey: "insights.title", icon: "calendar.badge.clock", route: .bankInsights(scope: "FIRMA")))
+        }
         items += [
             Shortcut(labelKey: "company.commitments", icon: "arrow.triangle.2.circlepath", route: .crm(.commitments)),
             Shortcut(labelKey: "crm.clientsSection", icon: "person.2", route: .crm(.clients)),
