@@ -38,6 +38,8 @@ enum AppRoute: Hashable {
     case documents(DocumentDirection, status: DocumentStatusFilter?)
     case document(AccountingDocument)
     case jpk
+    /// Najbliższe 30 dni i stałe płatności: "FIRMA" albo "PRYWATNE".
+    case bankInsights(scope: String)
     case crm(CrmRegistry)
 }
 

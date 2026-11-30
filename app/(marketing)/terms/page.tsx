@@ -12,7 +12,7 @@ export default function TermsPage() {
   return (
     <article className="mx-auto max-w-3xl px-5 py-16 sm:py-20">
       <h1 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">Regulamin</h1>
-      <p className="mt-3 text-sm text-muted-foreground">Ostatnia aktualizacja: 29 maja 2026</p>
+      <p className="mt-3 text-sm text-muted-foreground">Ostatnia aktualizacja: 30 listopada 2026</p>
 
       <div className="mt-10 space-y-10 text-[15px] leading-relaxed text-foreground/90">
         <section className="space-y-3">
@@ -20,7 +20,7 @@ export default function TermsPage() {
           <p>
             Solvio to aplikacja do śledzenia i analizy wydatków: skanowanie paragonów, kategoryzacja,
             porównywanie cen, rozliczenia grupowe oraz raporty. Usługę świadczy <strong>Programo
-            s.c.</strong> Korzystając z Solvio, akceptujesz niniejszy regulamin.
+            s.j.</strong> (NIP 7792604466, KRS 0001233841). Korzystając z Solvio, akceptujesz niniejszy regulamin.
           </p>
         </section>
 
@@ -67,9 +67,11 @@ export default function TermsPage() {
         <section className="space-y-3">
           <h2 className="text-xl font-semibold text-foreground">6. Integracja bankowa</h2>
           <p>
-            Połączenie konta bankowego jest opcjonalne i realizowane przez licencjonowanego dostawcę
-            usług dostępu do informacji o rachunku (AIS). Udostępniamy wyłącznie odczyt historii
-            transakcji; nie inicjujemy płatności. Połączenie możesz w każdej chwili odłączyć.
+            Połączenie rachunku bankowego jest opcjonalne i realizowane przez Enable Banking Oy,
+            dostawcę usługi dostępu do informacji o rachunku (AIS). Zgodę wyrażasz w serwisie swojego
+            banku. Pobieramy wyłącznie saldo i historię transakcji; nie inicjujemy płatności.
+            Dopasowania przelewów do faktur i podatków są propozycjami: zapłatę zatwierdza człowiek.
+            Połączenie możesz w każdej chwili odłączyć w aplikacji albo w banku.
           </p>
         </section>
 

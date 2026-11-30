@@ -149,6 +149,7 @@ struct MainTabView: View {
         case .documents(let direction, let status): DocumentsView(direction: direction, status: status)
         case .document(let item): DocumentDetailView(initial: item)
         case .jpk: JpkView()
+        case .bankInsights(let scope): BankInsightsView(scope: scope)
         case .crm(let registry): CrmSectionScreen(registry: registry)
         }
     }
